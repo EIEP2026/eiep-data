@@ -1,7 +1,99 @@
 {
- "generated_at": "2026-11-30T02:04:23.148438+00:00",
+ "generated_at": "2026-11-30T09:57:24.853488+00:00",
  "disclaimer": "Información extraída de fuentes oficiales públicas, con enlace al original. Los resúmenes e impactos son orientativos y no constituyen asesoramiento jurídico. La mención de un organismo no implica aval ni vinculación con él.",
  "updates": [
+  {
+   "id": "1e801928-78d3-4a9c-b0ac-1868b2e49488",
+   "source": "boe",
+   "country": "ES",
+   "category": "law",
+   "title": "Resolución de 27 de noviembre de 2026, de la Entidad Pública Empresarial Administrador de Infraestructuras Ferroviarias, por la que se publica el Acuerdo del Consejo de Administración de 26 de noviembre de 2026, por el que se aprueba el Reglamento de determinación de los cánones ferroviarios del Administrador de Infraestructuras Ferroviarias.",
+   "summary": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25163",
+   "published_at": "2026-11-30",
+   "first_seen_at": null,
+   "impact": "negative",
+   "impact_summary": "Se aprueba el Reglamento de determinación de los cánones ferroviarios de ADIF, estableciendo tarifas anuales para 2026-2028. Las tarifas se aplican por tren‑kilómetro según tipo de línea y servicio.",
+   "affected": "Operadores y empresas que utilizan la infraestructura ferroviaria de ADIF",
+   "urgency": "medium",
+   "topics": [],
+   "analysis_basis": "fulltext",
+   "regions": [],
+   "source_name": "Boletín Oficial del Estado (BOE)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-30"
+  },
+  {
+   "id": "4286237a-9131-4773-ad75-d86e77270187",
+   "source": "boe",
+   "country": "ES",
+   "category": "law",
+   "title": "Real Decreto 1044/2026, de 25 de noviembre, por el que se modifica el Real Decreto 579/2017, de 9 de junio, por el que se regulan determinados aspectos relativos a la fabricación, presentación y comercialización de los productos del tabaco y los productos relacionados.",
+   "summary": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25082",
+   "published_at": "2026-11-30",
+   "first_seen_at": null,
+   "impact": "negative",
+   "impact_summary": "El Real Decreto 1044/2026 modifica el RD 579/2017 ampliando la regulación, registro y control de cigarrillos electrónicos, envases de recarga y productos a base de hierbas. Introduce nuevas definiciones y obligaciones de verificación para fabricantes, importadores y distribuidores.",
+   "affected": "Fabricantes, importadores y distribuidores de cigarrillos electrónicos y productos relacionados",
+   "urgency": "medium",
+   "topics": [],
+   "analysis_basis": "fulltext",
+   "regions": [],
+   "source_name": "Boletín Oficial del Estado (BOE)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-30"
+  },
+  {
+   "id": "4e45f12f-321d-4232-b8f9-49111da03fa9",
+   "source": "boe",
+   "country": "ES",
+   "category": "law",
+   "title": "Resolución de 27 de noviembre de 2026, de la Entidad Pública Empresarial ADIF-Alta Velocidad, por la que se publica el Acuerdo del Consejo de Administración de 26 de noviembre de 2026, por el que se aprueba el Reglamento de determinación de los cánones ferroviarios de ADIF-Alta Velocidad.",
+   "summary": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25162",
+   "published_at": "2026-11-30",
+   "first_seen_at": null,
+   "impact": "negative",
+   "impact_summary": "Se aprueba el Reglamento de determinación de los cánones ferroviarios de ADIF‑Alta Velocidad, estableciendo tarifas anuales para 2026‑2028. Las empresas que utilicen la infraestructura ferroviaria deberán pagar los cánones según las cuantías publicadas.",
+   "affected": "Empresas y autónomos que usen la infraestructura de ADIF‑Alta Velocidad",
+   "urgency": "medium",
+   "topics": [],
+   "analysis_basis": "fulltext",
+   "regions": [],
+   "source_name": "Boletín Oficial del Estado (BOE)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-30"
+  },
+  {
+   "id": "69a8b52a-e9c5-4afe-8e5a-9a58e59f1e09",
+   "source": "boe",
+   "country": "ES",
+   "category": "law",
+   "title": "Orden TED/1279/2026, de 26 de noviembre, por la que se modifica la Orden TED/1315/2022, de 23 de diciembre, por la que en ejecución de la sentencia del Tribunal Supremo de 16 de noviembre de 2021, recaída en el recurso contencioso-administrativo 301/2020, se regulan las subastas para el suministro de combustible y determinación del precio de combustible, se autorizan nuevos combustibles, se establecen los valores unitarios de referencia, aplicable a las instalaciones de producción de energía elé",
+   "summary": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25083",
+   "published_at": "2026-11-30",
+   "first_seen_at": null,
+   "impact": "negative",
+   "impact_summary": "Modifica el cálculo del precio de referencia del gas natural en Baleares, Canarias y Melilla, añadiendo un componente por transporte y puesta en puerto. Hasta que se determine el valor definitivo, se fija transitoriamente en 9,8744 €/MWh.",
+   "affected": "Instalaciones de producción eléctrica en territorios no peninsulares",
+   "urgency": "high",
+   "topics": [],
+   "analysis_basis": "fulltext",
+   "regions": [],
+   "source_name": "Boletín Oficial del Estado (BOE)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-30"
+  },
   {
    "id": "011023b6-0fd4-44a2-b91b-a0c5b253336b",
    "source": "bgbl",
@@ -3606,6 +3698,54 @@
    "date": "2026-11-28"
   },
   {
+   "id": "d6eaa8d6-c91c-4dff-8833-527d731a9c40",
+   "source": "bmf",
+   "country": "DE",
+   "category": "tax",
+   "title": "Artikel 344 und 345 der Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (MwStSystRL) - Sonderregelung für Anlagegold",
+   "summary": null,
+   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2026-11-27-verzeichnis-goldmuenzen.html",
+   "published_at": "2026-11-27",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Los artículos 344 y 345 de la Directiva 2006/112/CE establecen una regla especial para el oro de inversión. La norma afecta al tratamiento del IVA del oro.",
+   "affected": "empresas que comercializan oro de inversión en Alemania",
+   "urgency": "low",
+   "topics": [
+    "tax"
+   ],
+   "analysis_basis": "title",
+   "regions": [],
+   "source_name": "Bundesministerium der Finanzen (BMF)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-27"
+  },
+  {
+   "id": "2644f86a-e1ea-4b46-a8e3-07a398a42607",
+   "source": "foerderdb",
+   "country": "DE",
+   "category": "funding",
+   "title": "Hamburger Weiterbildungsbonus PLUS",
+   "summary": "Die Freie und Hansestadt Hamburg fördert aus Mitteln des Europäischen Sozialfonds (ESF) die Weiterbildung und Qualifizierung von Beschäftigten. Ziel ist die Stärkung der individuellen Beschäftigungsfähigkeit und damit die Sicherung der beruflichen Zukunft von Hamburgerinnen und Hamburgern.",
+   "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Hamburg/hamburger-weiterbildungsbonus-plus.html?etcc_cmp=RSS&etcc_med=RSS-Feed&et_cmp_seg5=RSS-Feed",
+   "published_at": "2026-11-27",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Hamburgo otorga un bono de formación adicional financiado por el Fondo Social Europeo para mejorar la cualificación de los trabajadores. La medida facilita la financiación de la capacitación.",
+   "affected": "empleadores y trabajadores en Hamburgo",
+   "urgency": "low",
+   "topics": [],
+   "analysis_basis": "summary",
+   "regions": [],
+   "source_name": "Förderdatenbank (BMWK)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-27"
+  },
+  {
    "id": "0a1077f0-fe94-4c78-a3d7-9637e6ab41f6",
    "source": "bdns",
    "country": "ES",
@@ -7041,6 +7181,75 @@
    "date": "2026-11-24"
   },
   {
+   "id": "51bad574-0a33-47dc-968a-9e447e45a7d2",
+   "source": "bmf",
+   "country": "DE",
+   "category": "tax",
+   "title": "Berücksichtigung ausländischer Verhältnisse; Ländergruppeneinteilung ab 1. Januar 2026 bzw. ab 1. Januar 2027",
+   "summary": null,
+   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2026-11-23-beruecks-auslaendischer-verhaeltnisse.html",
+   "published_at": "2026-11-23",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Se actualiza la clasificación de situaciones extranjeras y la agrupación de países a partir del 1 de enero de 2026 o 2027. La medida modifica criterios fiscales o administrativos.",
+   "affected": "contribuyentes y empresas con relaciones internacionales en Alemania",
+   "urgency": "low",
+   "topics": [],
+   "analysis_basis": "title",
+   "regions": [],
+   "source_name": "Bundesministerium der Finanzen (BMF)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-23"
+  },
+  {
+   "id": "4f5ca69f-0195-41c8-8fba-3dbfce41be2b",
+   "source": "eurlex",
+   "country": "EU",
+   "category": "law",
+   "title": "Commission Implementing Regulation (EU) 2026/2640 of 23 November 2026 prohibiting fishing operations for sandy ray in United Kingdom and Union waters of 6a, 6b, 7a-c and 7e-k for fishing vessels flying the flag of a Member State of the European Union, as well as fishing for such stock without a vessel in those areas",
+   "summary": null,
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2640",
+   "published_at": "2026-11-23",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Se prohíben las operaciones de pesca de raya arenosa en aguas del Reino Unido y de la Unión para buques con bandera de un Estado miembro. La norma impone restricciones de actividad pesquera.",
+   "affected": "armadores y empresas pesqueras de la UE",
+   "urgency": "low",
+   "topics": [],
+   "analysis_basis": "title",
+   "regions": [],
+   "source_name": "EUR-Lex (Unión Europea)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-23"
+  },
+  {
+   "id": "a9ea63b9-d416-4d9e-88c4-1e928a80bd11",
+   "source": "eurlex",
+   "country": "EU",
+   "category": "law",
+   "title": "Commission Implementing Regulation (EU) 2026/2646 of 23 November 2026 amending or repealing certain regulations on the classification of goods in the Combined Nomenclature",
+   "summary": null,
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2646",
+   "published_at": "2026-11-23",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Se modifican o derogan regulaciones sobre la clasificación de mercancías en la Nomenclatura Combinada. La medida afecta la codificación aduanera de productos.",
+   "affected": "empresas importadoras y exportadoras en la UE",
+   "urgency": "low",
+   "topics": [],
+   "analysis_basis": "title",
+   "regions": [],
+   "source_name": "EUR-Lex (Unión Europea)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-23"
+  },
+  {
    "id": "7a8dacf6-f87f-4e05-857f-0a62a63a622b",
    "source": "bdns",
    "country": "ES",
@@ -7643,6 +7852,52 @@
    "deadline": null,
    "opens_at": null,
    "date": "2026-11-23"
+  },
+  {
+   "id": "4acf4b14-3474-4bf8-838b-b23a4d40caf9",
+   "source": "eurlex",
+   "country": "EU",
+   "category": "law",
+   "title": "Commission Implementing Regulation (EU) 2026/2631 of 22 November 2026 on the registration of the geographical indication Hälsingeostkaka (PGI) in the Union register of geographical indications pursuant to Regulation (EU) 2024/1143 of the European Parliament and of the Council",
+   "summary": null,
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2631",
+   "published_at": "2026-11-22",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Se registra la indicación geográfica protegida Hälsingeostkaka en el registro de la UE. La norma reconoce y protege este producto regional.",
+   "affected": "productores y comercializadores de Hälsingeostkaka",
+   "urgency": "low",
+   "topics": [],
+   "analysis_basis": "title",
+   "regions": [],
+   "source_name": "EUR-Lex (Unión Europea)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-22"
+  },
+  {
+   "id": "9d05af60-5b28-4697-a52f-1780fb77d284",
+   "source": "eurlex",
+   "country": "EU",
+   "category": "law",
+   "title": "Commission Implementing Regulation (EU) 2026/2630 of 22 November 2026 on the registration of the geographical indication Salam Poiana Mărului (PGI) in the Union register of geographical indications pursuant to Regulation (EU) 2024/1143 of the European Parliament and of the Council",
+   "summary": null,
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2630",
+   "published_at": "2026-11-22",
+   "first_seen_at": null,
+   "impact": "unknown",
+   "impact_summary": "Se registra la indicación geográfica protegida Salam Poiana Mărului en el registro de la UE. La norma reconoce y protege este producto regional.",
+   "affected": "productores y comercializadores de Salam Poiana Mărului",
+   "urgency": "low",
+   "topics": [],
+   "analysis_basis": "title",
+   "regions": [],
+   "source_name": "EUR-Lex (Unión Europea)",
+   "funder_type": "public",
+   "deadline": null,
+   "opens_at": null,
+   "date": "2026-11-22"
   },
   {
    "id": "579872ba-4a19-4360-beca-11eb44156cc3",
@@ -71064,281 +71319,6 @@
    "deadline": null,
    "opens_at": null,
    "date": "2026-06-05"
-  },
-  {
-   "id": "bc6f31a1-e441-440f-b27e-6484eee34ad0",
-   "source": "boe",
-   "country": "ES",
-   "category": "law",
-   "title": "Resolución de 12 de mayo de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Rolwind Málaga 1, SL, autorización administrativa previa y autorización administrativa de construcción para el proyecto de almacenamiento energético stand alone «ST Cerrillo», de 77,6 MW de potencia instalada, y su infraestructura de evacuación, en Álora (Málaga).",
-   "summary": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12163",
-   "published_at": "2026-06-05",
-   "first_seen_at": null,
-   "impact": null,
-   "impact_summary": null,
-   "affected": null,
-   "urgency": null,
-   "topics": [],
-   "analysis_basis": null,
-   "regions": [],
-   "source_name": "Boletín Oficial del Estado (BOE)",
-   "funder_type": "public",
-   "deadline": null,
-   "opens_at": null,
-   "date": "2026-06-05"
-  },
-  {
-   "id": "d08172c7-b81d-46c5-8c9f-e2a79698c75a",
-   "source": "boe",
-   "country": "ES",
-   "category": "law",
-   "title": "Resolución de 25 de mayo de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con la Asociación de Empresarios del Textil de la Comunidad Valenciana, para la organización de las misiones inversas de compradores y prescriptores de opinión del sector del textil hogar, en el marco de la Feria Textilhogar-Home Textiles Premium, a celebrar en Valencia.",
-   "summary": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12164",
-   "published_at": "2026-06-05",
-   "first_seen_at": null,
-   "impact": null,
-   "impact_summary": null,
-   "affected": null,
-   "urgency": null,
-   "topics": [],
-   "analysis_basis": null,
-   "regions": [
-    "ES-VC"
-   ],
-   "source_name": "Boletín Oficial del Estado (BOE)",
-   "funder_type": "public",
-   "deadline": null,
-   "opens_at": null,
-   "date": "2026-06-05"
-  },
-  {
-   "id": "e261cfcb-0feb-480a-b24e-6f08e6143069",
-   "source": "boe",
-   "country": "ES",
-   "category": "law",
-   "title": "Resolución de 25 de mayo de 2026, de la Universidad Rey Juan Carlos, por la que se publica la modificación del plan de estudios de Máster en Economía y Análisis Empresarial.",
-   "summary": "UNIVERSIDADES",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12178",
-   "published_at": "2026-06-05",
-   "first_seen_at": null,
-   "impact": null,
-   "impact_summary": null,
-   "affected": null,
-   "urgency": null,
-   "topics": [],
-   "analysis_basis": null,
-   "regions": [],
-   "source_name": "Boletín Oficial del Estado (BOE)",
-   "funder_type": "public",
-   "deadline": null,
-   "opens_at": null,
-   "date": "2026-06-05"
-  },
-  {
-   "id": "fd6d7f02-40f1-4cff-a2f6-6d138eefcd50",
-   "source": "boe",
-   "country": "ES",
-   "category": "funding",
-   "title": "Resolución de 3 de junio de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se actualiza el Anexo 1 incluido en la Resolución de 4 de julio de 2017, de la Secretaría General del Tesoro y Política Financiera, por la que se define el principio de prudencia financiera aplicable a las operaciones de endeudamiento y derivados de las comunidades autónomas y entidades locales.",
-   "summary": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12042",
-   "published_at": "2026-06-05",
-   "first_seen_at": null,
-   "impact": null,
-   "impact_summary": null,
-   "affected": null,
-   "urgency": null,
-   "topics": [
-    "funding"
-   ],
-   "analysis_basis": null,
-   "regions": [],
-   "source_name": "Boletín Oficial del Estado (BOE)",
-   "funder_type": "public",
-   "deadline": null,
-   "opens_at": null,
-   "date": "2026-06-05"
-  },
-  {
-   "id": "129aa207-10c8-49fa-8be0-0b2b610efc9e",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "PEF GENERAL 2026",
-   "summary": "CANARIAS · CONSEJERÍA DE PRESIDENCIA, ADMINISTRACIONES PÚBLICAS, JUSTICIA Y SEGURIDAD",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910795",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se publica el PEF GENERAL 2026 para Canarias.",
-   "affected": "Empresas y autónomos en Canarias",
-   "urgency": "low",
-   "topics": [],
-   "analysis_basis": "summary",
-   "regions": [
-    "ES-CN"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-12-31",
-   "opens_at": "2026-01-01",
-   "date": "2026-06-04"
-  },
-  {
-   "id": "394a0ca1-9ee8-4fef-a6d0-0e724405fea2",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "PEF GENERAL 2026",
-   "summary": "CANARIAS · CONSEJERÍA DE PRESIDENCIA, ADMINISTRACIONES PÚBLICAS, JUSTICIA Y SEGURIDAD",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910794",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se publica el PEF GENERAL 2026 para Canarias.",
-   "affected": "Empresas y autónomos en Canarias",
-   "urgency": "low",
-   "topics": [],
-   "analysis_basis": "summary",
-   "regions": [
-    "ES-CN"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-12-31",
-   "opens_at": "2026-01-01",
-   "date": "2026-06-04"
-  },
-  {
-   "id": "50c288d4-3e5e-47f0-9dbc-74c4d39e2b81",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "Convenio Asociación de Industrias del Calzado y Conexas de La Rioja AICCOR",
-   "summary": "LA RIOJA · AGENCIA DE DESARROLLO ECONÓMICO DE LA RIOJA",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910584",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se firma convenio con la Asociación de Industrias del Calzado y Conexas de La Rioja.",
-   "affected": "Empresas del sector calzado en La Rioja",
-   "urgency": "low",
-   "topics": [],
-   "analysis_basis": "title",
-   "regions": [
-    "ES-RI"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-12-31",
-   "opens_at": "2026-01-01",
-   "date": "2026-06-04"
-  },
-  {
-   "id": "785fbb88-8447-40fd-9e82-68add4d22bae",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "Subvención al Ayuntamiento de Villava-Atarrabia  para el nuevo suelo del polideportivo Hermanos Induráin",
-   "summary": "COMUNIDAD FORAL DE NAVARRA · INSTITUTO NAVARRO DE DEPORTE",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910568",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se concede subvención al Ayuntamiento de Villava-Atarrabia para el suelo del polideportivo.",
-   "affected": "Empresas y autónomos en Navarra",
-   "urgency": "low",
-   "topics": [
-    "funding"
-   ],
-   "analysis_basis": "title",
-   "regions": [
-    "ES-NC"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-12-31",
-   "opens_at": "2026-06-04",
-   "date": "2026-06-04"
-  },
-  {
-   "id": "7c811574-9874-498e-b699-7af7a7bd30c6",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "SUBVENCION FUND ATENCION A LA FAMILIA 2026",
-   "summary": "CANARIAS · CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910787",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se anuncia la Subvención Fund Atención a la Familia 2026 para Canarias.",
-   "affected": "Empresas y autónomos en Canarias",
-   "urgency": "low",
-   "topics": [
-    "funding"
-   ],
-   "analysis_basis": "summary",
-   "regions": [
-    "ES-CN"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-12-31",
-   "opens_at": "2026-01-01",
-   "date": "2026-06-04"
-  },
-  {
-   "id": "802db4de-f379-4f97-9961-ec19656be5fe",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "CONVENIO DE COLABORACIÓN ENTRE A CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDADE E ALIAD-ULTREIA PARA O MANTEMENTO DUN DISPOSITIVO DE ACOLLIDA PARA A ATENCIÓN A MULLERES VÍTIMAS DE EXPLOTACIÓN SEXUAL E TRATA",
-   "summary": "GALICIA · CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910639",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se firma convenio de colaboración para un dispositivo de acogida para mujeres víctimas de explotación sexual.",
-   "affected": "Empresas y autónomos en Galicia",
-   "urgency": "low",
-   "topics": [],
-   "analysis_basis": "title",
-   "regions": [
-    "ES-GA"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-11-30",
-   "opens_at": "2025-12-01",
-   "date": "2026-06-04"
-  },
-  {
-   "id": "cc3febdf-90f3-4201-89ec-e0d10840de7c",
-   "source": "bdns",
-   "country": "ES",
-   "category": "funding",
-   "title": "Convenio con la IGP Pimiento Riojano",
-   "summary": "LA RIOJA · CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE",
-   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/910743",
-   "published_at": "2026-06-04",
-   "first_seen_at": null,
-   "impact": "positive",
-   "impact_summary": "Se firma convenio con la IGP Pimiento Riojano.",
-   "affected": "Empresas del sector agroalimentario en La Rioja",
-   "urgency": "low",
-   "topics": [],
-   "analysis_basis": "title",
-   "regions": [
-    "ES-RI"
-   ],
-   "source_name": "Base de Datos Nacional de Subvenciones (BDNS)",
-   "funder_type": "public",
-   "deadline": "2026-12-31",
-   "opens_at": "2026-01-01",
-   "date": "2026-06-04"
   }
  ],
  "opportunities": [
@@ -71691,6 +71671,31 @@
     "90611000",
     "45233141",
     "45233142"
+   ]
+  },
+  {
+   "id": "392a364f-0493-47c1-9f15-2a96bc0bdf6f",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Servicios postales relacionados con cartas – Briefdienstleistungen für die Justizbehörden in Niederbayern (ohne Kelheim und Straubing)",
+   "summary": "Comprador: Freistaat Bayern, vertreten durch den Präsidenten des Oberlandesgerichts München",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825047-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-11-30",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "64112000",
+    "60160000",
+    "64121100",
+    "64112000",
+    "60160000",
+    "64121100"
    ]
   },
   {
@@ -74516,6 +74521,51 @@
    ]
   },
   {
+   "id": "3f0557f1-4040-4181-a91f-0ba351a7ef18",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Italia – Autobuses de servicio público – Procedura aperta ex art. 71, comma 3 del Codice di importo superiore alla soglia di rilevanza europea, afferente al settore speciale, suddivisa in tre lotti, per l’Affidamento della fornitura di autobus a gasolio ed elettrici, con applicazione del criterio dell’offerta economicamente più vantaggiosa ex art 108, comma 1 e 149 del D.Lgs 36/2023",
+   "summary": "Comprador: AGRIGENTINA TRASPORTI AUTOMOBILISTICI A.T.A. SRL",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824824-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-01",
+   "country": "IT",
+   "countries": [
+    "IT"
+   ],
+   "cpv": [
+    "34121100",
+    "34144910",
+    "34121100",
+    "34121100",
+    "34144910"
+   ]
+  },
+  {
+   "id": "5cc64520-748d-467d-a5a9-5ef61ef30f0c",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Servicios a empresas: legislación, mercadotecnia, asesoría, selección de personal, imprenta y seguridad – Erbringung von Unterstützungsleistungen zur Definition und Weiterentwicklung sowie Erstellung des Leistungsverzeichnisses für die Pflege der Außenanlagen des CISPA-Campus",
+   "summary": "Comprador: CISPA - Helmholtz-Zentrum für Informationssicherheit gGmbH",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824800-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-01",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "79000000",
+    "79000000"
+   ]
+  },
+  {
    "id": "3d5768f3-a44d-4276-897a-d2f384f0e6f9",
    "source": "ted",
    "source_name": "Tenders Electronic Daily (TED, UE)",
@@ -76587,6 +76637,123 @@
    ]
   },
   {
+   "id": "37bb715d-5bdf-40b8-9738-da037bf35fe5",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Polonia – Servicios de entrega de comidas a domicilio – Sukcesywne świadczenie usług cateringowych dla uczniów Zespołu Szkół Ogólnokształcących nr 1 im. Zbigniewa Herberta w Lublinie",
+   "summary": "Comprador: Lubelskie Centrum Ekonomiczno-Administracyjne Oświaty",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824569-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-02",
+   "country": "PL",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "55521100",
+    "55521200",
+    "55520000",
+    "55523000",
+    "55524000",
+    "55523100",
+    "55521100",
+    "55521200",
+    "55520000",
+    "55523000",
+    "55524000",
+    "55523100"
+   ]
+  },
+  {
+   "id": "57e2cb3d-44e7-44cc-89a6-22d52b92f0a9",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Paquetes de software y sistemas de información – VMware Servervirtualisierung",
+   "summary": "Comprador: München Klinik gGmbH",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824643-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-02",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "48000000",
+    "48000000"
+   ]
+  },
+  {
+   "id": "c3cac921-8605-4b6e-acb0-781288183634",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Polonia – Paquetes de software y sistemas de información – Dostawa subskrypcji oprogramowania do ochrony serwerów i maszyn wirtualnych.",
+   "summary": "Comprador: Sąd Apelacyjny we Wrocławiu",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825189-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-02",
+   "country": "PL",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "48000000"
+   ]
+  },
+  {
+   "id": "d12967e5-93f8-4477-91fc-116609d107fd",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Polonia – Servicios de concesión de crédito – Udzielenie kredytu długoterminowego w wysokości 4 700 000,00 zł z przeznaczeniem na finansowanie planowanego deficytu budżetu",
+   "summary": "Comprador: Gmina Sławno",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824983-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-02",
+   "country": "PL",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "66113000",
+    "66113000"
+   ]
+  },
+  {
+   "id": "f812e4fa-f2c6-4e02-ac17-3e28846a82a0",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Electricidad – Stromlieferung und Energiemanagement 2027",
+   "summary": "Comprador: HDP Gesellschaft für ganzheitliche Datenverarbeitung mbH",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824899-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-02",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "09310000",
+    "71314000",
+    "09310000",
+    "71314000"
+   ]
+  },
+  {
    "id": "1c7b111c-abc3-4ab0-b3d1-2154c1262a76",
    "source": "ted",
    "source_name": "Tenders Electronic Daily (TED, UE)",
@@ -78305,6 +78472,123 @@
    ]
   },
   {
+   "id": "4f7666ca-d7a8-4d2c-9010-135eed026f16",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Francia – Mantenimiento de software de tecnología de la información – Tierce Maintenance Applicative (TMA), évolutive (TME) et prestations associées des applications de dépôt des annonces économiques (AMF, BODACC, DCA, e-ARP, e-BALO, e-SUCCESSION, OS-OP, PIAMP et PILA)",
+   "summary": "Comprador: Direction des services administratifs et financiers",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825120-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-03",
+   "country": "FR",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "72267100",
+    "72267100"
+   ]
+  },
+  {
+   "id": "6682653a-7348-4147-8e94-e636ed590806",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Polonia – Paquetes de software y sistemas de información – Dostawa subskrypcji wraz z zapewnieniem usług wsparcia technicznego oraz usług godzin eksperckich dla HPE Morpheus Enterprise Software",
+   "summary": "Comprador: Centralny Ośrodek Informatyki",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825052-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-03",
+   "country": "PL",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "35120000",
+    "72250000",
+    "72611000",
+    "48000000",
+    "35120000",
+    "72250000",
+    "72611000"
+   ]
+  },
+  {
+   "id": "db40ee82-f7c7-4fbd-b98b-031ff5f6b092",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Polonia – Trabajos de construcción – Przebudowa pomieszczeń budynku B1 na potrzeby pracowni krioterapii",
+   "summary": "Comprador: Narodowy Instytut Geriatrii, Reumatologii i Rehabilitacji im. prof. dr hab. med. Eleonory Reicher",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824761-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-03",
+   "country": "PL",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45000000",
+    "45300000",
+    "45210000",
+    "45400000",
+    "45300000",
+    "45000000",
+    "45210000",
+    "45300000",
+    "45400000"
+   ]
+  },
+  {
+   "id": "e6b028e2-2dca-45c1-8deb-ba15cdfd0658",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Chequia – Trabajos de restauración – „Transformace příspěvkové organizace Domov Na zámečku Rokytnice – objekt Přerov, Pod Skalkou a Středisko sociální prevence Olomouc – pobočka Přerov“",
+   "summary": "Comprador: Olomoucký kraj",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825037-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-03",
+   "country": "CZ",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "45454100",
+    "45111220",
+    "45111100",
+    "45215200",
+    "45220000",
+    "45311000",
+    "45331000",
+    "45332000",
+    "77310000",
+    "71250000",
+    "71320000",
+    "45454100",
+    "45331000",
+    "45215200",
+    "45111100",
+    "45111220",
+    "45220000",
+    "45311000",
+    "45332000",
+    "77310000",
+    "71250000",
+    "71320000"
+   ]
+  },
+  {
    "id": "03d3ee3f-51ed-4200-9662-9944c460f1ea",
    "source": "ted",
    "source_name": "Tenders Electronic Daily (TED, UE)",
@@ -79854,6 +80138,48 @@
    ]
   },
   {
+   "id": "1b88d4c8-4ef7-4e79-bc24-b0a4f637b520",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Estonia – Agua potable – Pudelivee ostmine delegeeritud laovaruna",
+   "summary": "Comprador: Politsei- ja Piirivalveamet",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825181-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "EE",
+   "countries": [
+    "EE"
+   ],
+   "cpv": [
+    "41110000",
+    "41110000"
+   ]
+  },
+  {
+   "id": "2fc6c300-2f0f-4e3b-ad6d-382b82e8d802",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Lituania – Servicios relacionados con desperdicios y residuos – Atliekų, susidarančių laivuose, esančiuose Klaipėdos valstybiniame jūrų uoste, išskyrus laivą-saugyklą „Independence“ ir prie jo atvykstančius laivus, tvarkymo paslaugos",
+   "summary": "Comprador: Akcinė bendrovė Klaipėdos valstybinio jūrų uosto direkcija (PV)",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824789-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "LT",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "90500000",
+    "90500000"
+   ]
+  },
+  {
    "id": "5751e1cb-7081-489b-b3da-d4a4076839b9",
    "source": "ted",
    "source_name": "Tenders Electronic Daily (TED, UE)",
@@ -80157,6 +80483,181 @@
    "cpv": [
     "71313000",
     "71313000"
+   ]
+  },
+  {
+   "id": "150e2fcb-b128-4c1b-98d8-bfa5826cb79c",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Servicios a empresas: legislación, mercadotecnia, asesoría, selección de personal, imprenta y seguridad – Projektmanager nach § 29 NABEG_Los 2a_Juristische Unterstützungsleistungen",
+   "summary": "Comprador: Bundesnetzagentur",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824838-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "79000000",
+    "79100000",
+    "79000000",
+    "79100000"
+   ]
+  },
+  {
+   "id": "783c1de9-5f3f-4ece-a9c9-c5b2552e7843",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Instalación de semáforos – Lieferung und Montage von Lichtsignalanlagen",
+   "summary": "Comprador: Landeshauptstadt München, Baureferat",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825210-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "45316212",
+    "34996100",
+    "50232000",
+    "45316212",
+    "45316212",
+    "45316212",
+    "34996100",
+    "50232000",
+    "34996100",
+    "50232000",
+    "34996100",
+    "50232000"
+   ]
+  },
+  {
+   "id": "7cf528d0-c001-4dcb-87fe-606fc8200666",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Alemania – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – App-Entwicklung klasseSachsen (AT) für die 5. Sächsische Landesausstellung auf der Albrechtsburg in Meißen",
+   "summary": "Comprador: Staatliche Schlösser, Burgen und Gärten Sachsen gGmbH",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824956-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "DE",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "72000000",
+    "72212316",
+    "72212500",
+    "72212930",
+    "72262000",
+    "72000000",
+    "72212316",
+    "72212500",
+    "72212930",
+    "72262000"
+   ]
+  },
+  {
+   "id": "902cc62e-37ec-48a0-b493-c574034d2c20",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "España – Servicios de mantenimiento de alumbrado público de calles – Mantenimiento de instalaciones de alumbrado",
+   "summary": "Comprador: Ayuntamiento de Lemoiz - Ayuntamiento de Lemoiz",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825100-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "ES",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "50232100",
+    "50711000",
+    "50232110",
+    "50232100",
+    "50711000",
+    "50232110"
+   ]
+  },
+  {
+   "id": "974091bd-82a1-4c63-9ec1-33ff114b3b82",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Chequia – Trabajos de construcción – Rekonstrukce pavilonů E a F VŠB – TUO",
+   "summary": "Comprador: Vysoká škola báňská - Technická univerzita Ostrava",
+   "url": "https://ted.europa.eu/es/notice/-/detail/824711-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "CZ",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "45000000",
+    "45214000",
+    "45454000",
+    "45262700",
+    "45330000",
+    "45310000",
+    "45000000"
+   ]
+  },
+  {
+   "id": "a6cf76e0-dfeb-4000-a284-6f77db7c627c",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Chequia – Trabajos de construcción – Rekonstrukce přístavby ZŠ Náměstí na byty a Přestavba ZŠ Náměstí na knihovnu",
+   "summary": "Comprador: Město Kopřivnice",
+   "url": "https://ted.europa.eu/es/notice/-/detail/825328-2026",
+   "published_at": "2026-11-27",
+   "date": "2026-11-27",
+   "deadline": "2026-12-04",
+   "country": "CZ",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "45000000",
+    "45212330",
+    "45211341",
+    "45214200",
+    "45110000",
+    "45110000",
+    "45300000",
+    "45233100",
+    "45233160",
+    "45316100",
+    "77300000",
+    "45000000",
+    "45110000",
+    "45214200",
+    "45211341",
+    "45212330",
+    "45110000",
+    "45300000",
+    "45233100",
+    "45233160",
+    "45316100",
+    "77300000"
    ]
   },
   {
@@ -82494,464 +82995,6 @@
     "45233252",
     "45231000",
     "45454000"
-   ]
-  },
-  {
-   "id": "f846e454-e2c7-411b-967d-0f13cdab9a6e",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Italia – Electricidad, calefacción, energías solar y nuclear – Procedura aperta, ai sensi dell&#8217;art. 71 del d.lgs. n. 36/2023, per l&#8217;affidamento della fornitura di energia elettrica per le sedi di Bari e Foggia per l&#8217;anno 2027-2028",
-   "summary": "Comprador: AMIU Puglia S.p.A.",
-   "url": "https://ted.europa.eu/es/notice/-/detail/817834-2026",
-   "published_at": "2026-11-25",
-   "date": "2026-11-25",
-   "deadline": "2026-12-07",
-   "country": "IT",
-   "countries": [
-    "IT"
-   ],
-   "cpv": [
-    "09300000",
-    "09300000"
-   ]
-  },
-  {
-   "id": "88572ba5-c2b5-4ed3-9165-9ea59a919e92",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Letonia – Servicios de suministro de comidas para escuelas – Ēdināšanas pakalpojuma nodrošināšana Ogres Kalna pamatskolā",
-   "summary": "Comprador: Ogres novada pašvaldība",
-   "url": "https://ted.europa.eu/es/notice/-/detail/814573-2026",
-   "published_at": "2026-11-24",
-   "date": "2026-11-24",
-   "deadline": "2026-12-07",
-   "country": "LV",
-   "countries": [
-    "LV"
-   ],
-   "cpv": [
-    "55524000",
-    "55524000"
-   ]
-  },
-  {
-   "id": "02d56636-7d8b-4566-a60e-eb61cd4dc431",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Bulgaria – Equipo de red – „Закупуване на комуникационно оборудване – 2 бр. защитни стени“",
-   "summary": "Comprador: НАЦИОНАЛЕН СТАТИСТИЧЕСКИ ИНСТИТУТ",
-   "url": "https://ted.europa.eu/es/notice/-/detail/811647-2026",
-   "published_at": "2026-11-23",
-   "date": "2026-11-23",
-   "deadline": "2026-12-07",
-   "country": "BG",
-   "countries": [
-    "BG"
-   ],
-   "cpv": [
-    "32420000",
-    "32420000"
-   ]
-  },
-  {
-   "id": "6ba3ce8f-4b65-4f77-a8e3-8012798e09af",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Estonia – Servicios de limpieza y barrido de calles – Pärnu linna tänavate hooldus 2027 – 2031",
-   "summary": "Comprador: Pärnu Linnavalitsus",
-   "url": "https://ted.europa.eu/es/notice/-/detail/811679-2026",
-   "published_at": "2026-11-23",
-   "date": "2026-11-23",
-   "deadline": "2026-12-07",
-   "country": "EE",
-   "countries": [
-    "EE"
-   ],
-   "cpv": [
-    "90610000",
-    "90620000",
-    "90610000",
-    "90610000",
-    "90620000",
-    "90620000"
-   ]
-  },
-  {
-   "id": "cb07634a-fb30-4f1f-9f1f-665cc24c4d29",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Rumanía – Servicios relacionados con desperdicios y residuos – Delegarea gestiunii serviciului public de salubrizare din Comuna Chiajna, judetul Ilfov, colectarea separata si transportul deseurilor comunale si a altor fluxuri (deseuri municipale voluminoase si deseuri din constructii si demolari), salubrizare stradala si deszapezire",
-   "summary": "Comprador: COMUNA CHIAJNA",
-   "url": "https://ted.europa.eu/es/notice/-/detail/811315-2026",
-   "published_at": "2026-11-23",
-   "date": "2026-11-23",
-   "deadline": "2026-12-07",
-   "country": "RO",
-   "countries": [
-    "RO"
-   ],
-   "cpv": [
-    "90500000",
-    "90500000",
-    "90511100",
-    "90511200",
-    "90511300",
-    "90511400",
-    "90512000",
-    "90611000",
-    "90620000"
-   ]
-  },
-  {
-   "id": "3b201183-e021-4a02-8504-253e9aa9162a",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Letonia – Servicios de configuración de software – Studējošo portāla un mobilās lietotnes licenču, uzturēšanas un tehniskā atbalsta pakalpojuma iegāde",
-   "summary": "Comprador: Rīgas Stradiņa universitāte",
-   "url": "https://ted.europa.eu/es/notice/-/detail/807463-2026",
-   "published_at": "2026-11-20",
-   "date": "2026-11-20",
-   "deadline": "2026-12-07",
-   "country": "LV",
-   "countries": [
-    "LV"
-   ],
-   "cpv": [
-    "72265000",
-    "72267000",
-    "72265000",
-    "72267000"
-   ]
-  },
-  {
-   "id": "52ca913d-afe6-4aa0-828e-98a1c4e03430",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Letonia – Servicios de arquitectura, construcción, ingeniería e inspección – Būvniecības ieceres dokumentācijas izstrāde un autoruzraudzība pludmales izeju izbūvei Gaismas, Rasas, un Liedaga ielā, Liepājā",
-   "summary": "Comprador: Liepājas valstspilsētas pašvaldība",
-   "url": "https://ted.europa.eu/es/notice/-/detail/807789-2026",
-   "published_at": "2026-11-20",
-   "date": "2026-11-20",
-   "deadline": "2026-12-07",
-   "country": "LV",
-   "countries": [
-    "LV"
-   ],
-   "cpv": [
-    "71000000",
-    "71000000",
-    "71000000",
-    "71000000"
-   ]
-  },
-  {
-   "id": "60d207c6-2d85-4323-8b6e-00e19b9778ac",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Grecia – Material de iluminación y lámparas eléctricas – Προμήθεια ηλεκτροφωτισμού καταρρακτών Δήμου Έδεσσας (διαπραγμάτευση χωρίς προηγούμενη δημοσίευση, άρθρο 26, παρ. 2, περ. β, ν.4412/2016).",
-   "summary": "Comprador: ΔΗΜΟΣ ΕΔΕΣΣΑΣ",
-   "url": "https://ted.europa.eu/es/notice/-/detail/807542-2026",
-   "published_at": "2026-11-20",
-   "date": "2026-11-20",
-   "deadline": "2026-12-07",
-   "country": "GR",
-   "countries": [
-    "GR"
-   ],
-   "cpv": [
-    "31500000",
-    "31500000"
-   ]
-  },
-  {
-   "id": "cf9dba52-86e1-4d64-9078-1a04af3fbe99",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Grecia – Servicios de limpieza de edificios – ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΚΑΘΑΡΙΟΤΗΤΑΣ ΤΟΥ Γ.Ν.Α. «Ο ΕΥΑΓΓΕΛΙΣΜΟΣ-ΠΟΛΥΚΛΙΝΙΚΗ» ΝΠΔΔ",
-   "summary": "Comprador: ΓΝΑ Ο ΕΥΑΓΓΕΛΙΣΜΟΣ - ΠΟΛΥΚΛΙΝΙΚΗ ΝΠΔΔ",
-   "url": "https://ted.europa.eu/es/notice/-/detail/807868-2026",
-   "published_at": "2026-11-20",
-   "date": "2026-11-20",
-   "deadline": "2026-12-07",
-   "country": "GR",
-   "countries": [
-    "GR"
-   ],
-   "cpv": [
-    "90911200",
-    "90911200"
-   ]
-  },
-  {
-   "id": "c6ee069f-c370-4d68-9b2d-88cebdf412eb",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Eslovaquia – Escafandras y equipo de buceo – Potápačský materiál",
-   "summary": "Comprador: Ministerstvo vnútra Slovenskej republiky",
-   "url": "https://ted.europa.eu/es/notice/-/detail/804489-2026",
-   "published_at": "2026-11-19",
-   "date": "2026-11-19",
-   "deadline": "2026-12-07",
-   "country": "SK",
-   "countries": [
-    "SK"
-   ],
-   "cpv": [
-    "37412200",
-    "37412240",
-    "37412200",
-    "37412200",
-    "37412200",
-    "37412240",
-    "37412240",
-    "37412240"
-   ]
-  },
-  {
-   "id": "2a1a648b-7b31-4ac8-8888-ecfdc661f69a",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Rumanía – Trabajos de aislamiento térmico – Achizitia de executie lucrari pentru proiectul „Eficientizarea energetică a clădirilor rezidențiale din municipiul Hunedoara – bl 11, str. Viorele, Nr. 2” Cod SMIS 347655 , proiect finantat prin programul Regional Vest 2021-2027",
-   "summary": "Comprador: Municipiul Hunedoara",
-   "url": "https://ted.europa.eu/es/notice/-/detail/800764-2026",
-   "published_at": "2026-11-18",
-   "date": "2026-11-18",
-   "deadline": "2026-12-07",
-   "country": "RO",
-   "countries": [
-    "RO"
-   ],
-   "cpv": [
-    "45321000",
-    "45321000"
-   ]
-  },
-  {
-   "id": "30696a4c-c0dd-4845-8504-22d99ef7dd68",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Letonia – Servicios de limpieza – Telpu un teritorijas ikdienas uzkopšana Uriekstes ielā 42B, Rīgā",
-   "summary": "Comprador: Valsts akciju sabiedrība \"Valsts nekustamie īpašumi\"",
-   "url": "https://ted.europa.eu/es/notice/-/detail/800403-2026",
-   "published_at": "2026-11-18",
-   "date": "2026-11-18",
-   "deadline": "2026-12-07",
-   "country": "LV",
-   "countries": [
-    "LV"
-   ],
-   "cpv": [
-    "90910000",
-    "90910000"
-   ]
-  },
-  {
-   "id": "74f6307b-358b-41ab-90d2-ea340ef4cb0e",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Lituania – Servicios de atención al cliente – Kontaktų (skambučių) centro paslauga (NUTRAUKTAS)",
-   "summary": "Comprador: AB Klaipėdos vanduo (PV)",
-   "url": "https://ted.europa.eu/es/notice/-/detail/800810-2026",
-   "published_at": "2026-11-18",
-   "date": "2026-11-18",
-   "deadline": "2026-12-07",
-   "country": "LT",
-   "countries": [
-    "LT"
-   ],
-   "cpv": [
-    "79342320",
-    "79342320"
-   ]
-  },
-  {
-   "id": "343ef091-cf6b-404f-a456-4ce305b6b505",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Rumanía – Legumbres y hortalizas congeladas – PRODUSE ALIMENTARE LACTATE, CONGELATE",
-   "summary": "Comprador: SPITALUL JUDETEAN DE URGENTA ZALAU",
-   "url": "https://ted.europa.eu/es/notice/-/detail/797226-2026",
-   "published_at": "2026-11-17",
-   "date": "2026-11-17",
-   "deadline": "2026-12-07",
-   "country": "RO",
-   "countries": [
-    "RO"
-   ],
-   "cpv": [
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15331170",
-    "15543000",
-    "15542000",
-    "15544000",
-    "15543000",
-    "15512000",
-    "15551000"
-   ]
-  },
-  {
-   "id": "e139acce-7cfc-4e5a-9b53-6f53908c0bb5",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Francia – Servicios de reparación y mantenimiento de maquinaria – Installation, achat et livraison et maintenances d'aire technique de lavage pour les véhicules techniques de la CASA",
-   "summary": "Comprador: Communauté d'Agglomération Sophia Antipolis",
-   "url": "https://ted.europa.eu/es/notice/-/detail/796689-2026",
-   "published_at": "2026-11-17",
-   "date": "2026-11-17",
-   "deadline": "2026-12-07",
-   "country": "FR",
-   "countries": [
-    "FR"
-   ],
-   "cpv": [
-    "50530000",
-    "50530000",
-    "50530000"
-   ]
-  },
-  {
-   "id": "1aa91278-501a-4a02-9ca1-b3678bab96f9",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Letonia – Equipamiento y artículos médicos, farmacéuticos y de higiene personal – Ķirurģisko medicīnisko materiālu iegāde",
-   "summary": "Comprador: Sabiedrība ar ierobežotu atbildību \"Vidzemes slimnīca\"",
-   "url": "https://ted.europa.eu/es/notice/-/detail/792831-2026",
-   "published_at": "2026-11-16",
-   "date": "2026-11-16",
-   "deadline": "2026-12-07",
-   "country": "LV",
-   "countries": [
-    "LV"
-   ],
-   "cpv": [
-    "33000000",
-    "33000000"
-   ]
-  },
-  {
-   "id": "2aab09a5-9f44-4198-b93c-af50f2c62c97",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Croacia – Trabajos de construcción de establecimientos hospitalarios – IZGRADNJA NOVOG OBJEKTA DOMA ZDRAVLJA ZAGREB - ZAPAD - AMBULANTA ŠPANSKO",
-   "summary": "Comprador: GRAD ZAGREB",
-   "url": "https://ted.europa.eu/es/notice/-/detail/820589-2026",
-   "published_at": "2026-11-26",
-   "date": "2026-11-26",
-   "deadline": "2026-12-07",
-   "country": "HR",
-   "countries": [
-    "HR"
-   ],
-   "cpv": [
-    "45215140",
-    "45215140"
-   ]
-  },
-  {
-   "id": "2beedc25-edcb-4c87-8bbf-359dca511f36",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Alemania – Servicios de consultoría comercial y de gestión y servicios afines – Leitung Anwendung des Energiewirtschaftlichen Zentrums für verteidigungswichtige Infrastruktur (EZVI)",
-   "summary": "Comprador: Universität der Bundeswehr München",
-   "url": "https://ted.europa.eu/es/notice/-/detail/821239-2026",
-   "published_at": "2026-11-26",
-   "date": "2026-11-26",
-   "deadline": "2026-12-07",
-   "country": "DE",
-   "countries": [
-    "DE"
-   ],
-   "cpv": [
-    "79400000",
-    "79400000"
-   ]
-  },
-  {
-   "id": "5263944f-4a67-4a36-8e75-289f669fca30",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Bélgica – Equipo de laboratorio, óptico y de precisión (excepto gafas) – Acquisition d’un incubateur d’hémoculture, fourniture des consommables spécifiques associés et maintenance de l’équipement",
-   "summary": "Comprador: CHR Verviers",
-   "url": "https://ted.europa.eu/es/notice/-/detail/821071-2026",
-   "published_at": "2026-11-26",
-   "date": "2026-11-26",
-   "deadline": "2026-12-07",
-   "country": "BE",
-   "countries": [
-    "BE"
-   ],
-   "cpv": [
-    "38000000",
-    "38000000"
-   ]
-  },
-  {
-   "id": "67608bfa-7e38-46bc-8f55-6a215084cef4",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Polonia – Vehículos para servicios de emergencia – Zakup wozu średniego ratowniczo – gaśniczego dla OSP Alwernia w ramach realizacji programu Ochrony Ludności i Obrony Cywilnej 2025/2026",
-   "summary": "Comprador: Gmina Alwernia",
-   "url": "https://ted.europa.eu/es/notice/-/detail/821055-2026",
-   "published_at": "2026-11-26",
-   "date": "2026-11-26",
-   "deadline": "2026-12-07",
-   "country": "PL",
-   "countries": [
-    "PL"
-   ],
-   "cpv": [
-    "34144200",
-    "34144200",
-    "34114110"
    ]
   },
   {
