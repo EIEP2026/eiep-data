@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:27:06.436781+00:00",
+ "generated_at": "2026-11-30T02:04:23.148438+00:00",
  "disclaimer": "Información extraída de fuentes oficiales públicas, con enlace al original. Los resúmenes e impactos son orientativos y no constituyen asesoramiento jurídico. La mención de un organismo no implica aval ni vinculación con él.",
  "updates": [
   {
@@ -71343,48 +71343,6 @@
  ],
  "opportunities": [
   {
-   "id": "5511212a-7694-47e5-879c-1ee1641d12a9",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Portugal – Reparación y mantenimiento de planta depuradora de aguas residuales – EMPREITADA DE REMODELAÇÃO E PRESTAÇÃO DE SERVIÇOS DE ARRANQUE E EXPLORAÇÃO DA ETAR DO SALGUEIRO",
-   "summary": "Comprador: Associação de Municípios das Terras de Santa Maria",
-   "url": "https://ted.europa.eu/es/notice/-/detail/818236-2026",
-   "published_at": "2026-11-25",
-   "date": "2026-11-25",
-   "deadline": "2026-11-29",
-   "country": "PT",
-   "countries": [
-    "PT"
-   ],
-   "cpv": [
-    "45259100",
-    "45259100"
-   ]
-  },
-  {
-   "id": "b2708959-4dab-4cb2-a994-6b872054a9cb",
-   "source": "ted",
-   "source_name": "Tenders Electronic Daily (TED, UE)",
-   "kind": "tender",
-   "funder_type": "public",
-   "title": "Portugal – Paquetes de software de gestión de sistemas, almacenamiento y contenido – Aquisição de subscrição de licenciamento de software e aquisição de serviços conexos para os serviços centrais do MDN e IASFA",
-   "summary": "Comprador: Secretaria-Geral do Ministério da Defesa Nacional",
-   "url": "https://ted.europa.eu/es/notice/-/detail/811135-2026",
-   "published_at": "2026-11-23",
-   "date": "2026-11-23",
-   "deadline": "2026-11-29",
-   "country": "PT",
-   "countries": [
-    "PT"
-   ],
-   "cpv": [
-    "48780000",
-    "48780000"
-   ]
-  },
-  {
    "id": "7e1e389c-4773-488c-a79e-340da15417dc",
    "source": "ted",
    "source_name": "Tenders Electronic Daily (TED, UE)",
@@ -82951,6 +82909,49 @@
    "cpv": [
     "79400000",
     "79400000"
+   ]
+  },
+  {
+   "id": "5263944f-4a67-4a36-8e75-289f669fca30",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Bélgica – Equipo de laboratorio, óptico y de precisión (excepto gafas) – Acquisition d’un incubateur d’hémoculture, fourniture des consommables spécifiques associés et maintenance de l’équipement",
+   "summary": "Comprador: CHR Verviers",
+   "url": "https://ted.europa.eu/es/notice/-/detail/821071-2026",
+   "published_at": "2026-11-26",
+   "date": "2026-11-26",
+   "deadline": "2026-12-07",
+   "country": "BE",
+   "countries": [
+    "BE"
+   ],
+   "cpv": [
+    "38000000",
+    "38000000"
+   ]
+  },
+  {
+   "id": "67608bfa-7e38-46bc-8f55-6a215084cef4",
+   "source": "ted",
+   "source_name": "Tenders Electronic Daily (TED, UE)",
+   "kind": "tender",
+   "funder_type": "public",
+   "title": "Polonia – Vehículos para servicios de emergencia – Zakup wozu średniego ratowniczo – gaśniczego dla OSP Alwernia w ramach realizacji programu Ochrony Ludności i Obrony Cywilnej 2025/2026",
+   "summary": "Comprador: Gmina Alwernia",
+   "url": "https://ted.europa.eu/es/notice/-/detail/821055-2026",
+   "published_at": "2026-11-26",
+   "date": "2026-11-26",
+   "deadline": "2026-12-07",
+   "country": "PL",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "34144200",
+    "34144200",
+    "34114110"
    ]
   },
   {
